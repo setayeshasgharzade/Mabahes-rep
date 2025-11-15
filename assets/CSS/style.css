@@ -1,0 +1,139 @@
+        @font-face {
+            font-family: 'RobotoMono';
+            src: url('./assets/font/RobotoMono-Regular.ttf') format('truetype');
+        }  
+     body{
+            background-color: brown;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            min-height: 100vh;
+             font-family: 'RobotoMono', 'Courier New', monospace;
+        }
+
+        .card{
+            width: 400px;
+            height: 600px;
+            background-color: white;
+            border-radius: 50px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .text{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            align-items: center;
+            justify-content: center;
+            margin-top: 50px;
+            font-family: 'RobotoMono', 'Courier New', monospace;
+        }
+
+        p{
+            font-size: 15px;
+            margin: 10px 0;
+        }
+
+        span{
+            background-color: yellow;
+            padding: 2px 5px;
+        }
+
+        .line{
+            height: 4px;
+            width: 100%;
+            background-color: black;
+        }
+
+        .ticket-container{
+            flex: 3;
+            width: 50%;
+            height: 100%;
+            padding: 100px 0 6px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .ticket-wrapper {
+            position: relative;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .ticket{
+            width: 100%;
+            height: 100%; 
+            background-color: lightgrey;
+            border-radius: 20px;
+            display: flex;
+            border: dashed gray 3px;
+            border-right: none;
+            border-left: none;
+            border-top: none;
+            align-items: center;
+            justify-content: center;
+            gap: 27px;
+            position: absolute;
+            left: 0;
+            animation: print 3s linear infinite;
+        }
+
+        .ticket2{
+            width: 100%;
+            height: 100%; 
+            background-color: lightgrey;
+            border-radius: 20px;
+            display: flex;
+            border: dashed gray 3px;
+            border-right: none;
+            border-left: none;
+            border-top: none;
+            align-items: center;
+            justify-content: center;
+            gap: 27px;
+            position: absolute;
+            left: 0;
+            animation: print 3s linear infinite;
+            animation-delay: -1.5s;
+        }
+
+        .edge-left{
+            width: 50px;
+            height: 50px;
+            border-radius: 0 100% 100% 0;
+            background-color: white;
+            position: relative;
+            left: -25px;
+        }
+
+        .edge-right{
+            width: 50px;
+            height: 50px;
+            border-radius: 100% 0 0 100%;
+            background-color: white;
+            position: relative;
+            right: -25px;
+        }
+
+        .line-2{
+            height: 4px;
+            width: 50%;
+            background-color: gray;
+        }
+
+        @keyframes print {
+            0% {
+                transform: translateY(-100%);
+            }
+            100% {
+                transform: translateY(100%);
+            }
+        }
